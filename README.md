@@ -1,16 +1,16 @@
 # Glowing Katanas v2 (6 Add-On Weapons)
 
-**[⬇️ Download GlowingKatanas-v2.0.0.zip](https://github.com/Kingy420/glowing-katanas/releases/latest)** · Version 2.0.0 · [gta6-mods.fr page](https://gta6-mods.fr/en/crimson-katana-weapon-mod/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download GlowingKatanas-v2.0.0.zip](https://github.com/Kingy420/glowing-katanas/releases/latest)** · Version 2.0.0 · [Mod page](https://gta6-mods.fr/en/crimson-katana-weapon-mod/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Glowing Katanas v2 (6 Add-On Weapons)](screenshots/01.webp)
 
-THIS IS THE ADD-ON VERSION OF CRIMSON KATANA. NOTHING IS REPLACED: 6 FULLY ADD-ON KATANAS WITH THEIR OWN NAMES/MODELS/ICONS/ID'S. LOOKING FOR THE OLD REPLACE VERSION? IT'S STILL ON [MY GTA6-MODS.FR PROFILE](https://gta6-mods.fr/en/profile/Kingy420/).
+THIS IS THE ADD-ON VERSION OF CRIMSON KATANA. NOTHING IS REPLACED: 6 FULLY ADD-ON KATANAS WITH THEIR OWN NAMES/MODELS/ICONS/ID'S. LOOKING FOR THE OLD REPLACE VERSION? IT'S STILL ON [MY MOD PROFILE](https://gta6-mods.fr/en/profile/Kingy420/).
 
 **Glowing Katanas**, by Kingy420
 
 Six hand-built, high-detail glowing katanas, all true add-on weapons. Your machete is back to normal.
 
-⚠️ This mod is designed to work on a NON-OFFICIAL port of GTA VI on PC. It may be unstable or not work properly.
+⚠️ This mod is designed to work on a NON-OFFICIAL PC port. It may be unstable or not work properly.
 
 **The katanas**
 - 🔴 Crimson Katana
@@ -44,7 +44,7 @@ Works standalone or alongside **Grand Theft Star Wars 6**. Both are also in **Ki
 
 ## Requirements
 
-GTA VI PC (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA, and about 0.6 GB free disk space.
+The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA, and about 0.6 GB free disk space.
 
 **No game files included.** The installer builds the katanas from your own copy of the game.
 
@@ -90,4 +90,4 @@ SHA-256: 62e67569417e860f9cb9624569faab1c980e2acadd1c5cf08d07ee83ccb30dfc
 
 ---
 
-This is a fan-made mod. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game files are included. AI was partly used to make this mod.
+This is a fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher. No game files are included. AI was partly used to make this mod.
