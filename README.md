@@ -68,25 +68,27 @@ SHA-256: 62e67569417e860f9cb9624569faab1c980e2acadd1c5cf08d07ee83ccb30dfc
 
 ## Screenshots
 
-![Screenshot 2](screenshots/02.webp)
+![Six colours](screenshots/02.webp)
 
-![Screenshot 3](screenshots/03.webp)
+![All six katanas](screenshots/03.webp)
 
-![Screenshot 4](screenshots/04.webp)
+![Matte black blade](screenshots/04.webp)
 
-![Screenshot 5](screenshots/05.webp)
+![Glowing lines](screenshots/05.webp)
 
-![Screenshot 6](screenshots/06.webp)
+![Veins like flames](screenshots/06.webp)
 
-![Screenshot 7](screenshots/07.webp)
+![Cut someone and they catch fire](screenshots/07.webp)
 
-![Screenshot 8](screenshots/08.webp)
+![Throws lock on to the nearest head](screenshots/08.webp)
 
-![Screenshot 9](screenshots/09.webp)
+![It stays where it lands](screenshots/09.webp)
 
-![Screenshot 10](screenshots/10.webp)
+![Pull it out](screenshots/10.webp)
 
-![Screenshot 11](screenshots/11.webp)
+![Pick your colour](screenshots/11.webp)
+
+![True add-ons, nothing gets replaced](screenshots/12.webp)
 
 ---
 
