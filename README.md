@@ -1,6 +1,6 @@
 # Glowing Katanas v2 (6 Add-On Weapons)
 
-**[⬇️ Download GlowingKatanas-v2.0.0.zip](https://github.com/Kingy420/glowing-katanas/releases/latest)** · Version 2.0.0 · [Mod page](https://gta6-mods.fr/en/crimson-katana-weapon-mod/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download GlowingKatanas-v2.1.0.zip](https://github.com/Kingy420/glowing-katanas/releases/latest)** · Version 2.1.0 · [Mod page](https://gta6-mods.fr/en/crimson-katana-weapon-mod/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Glowing Katanas v2 (6 Add-On Weapons)](screenshots/01.webp)
 
@@ -32,6 +32,12 @@ Six hand-built, high-detail glowing katanas, all true add-on weapons. Your mache
 - 🗡️ **No magic return:** the katana stays where it lands. Walk over and pull it out.
 - 📋 **F5 menu** (controller: LB + D-pad Right): give yourself any katana, toggle head pops, throw homing and fire, raise the melee carry limit, rebind keys.
 
+**What's new in v2.1.0**
+- New settings window with its own look, for mouse and keyboard or controller. It replaces the old text menu.
+- Mouse buttons can be used as keys.
+- Esc and Backspace close the window without opening the pause menu.
+- Updating: close the game and run the new install.bat over the old version. Your settings stay.
+
 **What's new in v2**
 - True add-on weapons: own names, models and icons. Nothing replaced.
 - 6 colours instead of 1.
@@ -53,7 +59,7 @@ The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (http
 1. Install VODKA (or another ASI loader) with Kerosene's ViceHook and check it works in game.
 2. Have Crimson Katana v1 (Replace Weapon) installed? Uninstall it first with its uninstall.bat. The v2 installer checks for v1 and tells you if it's still there.
 3. Close the game.
-4. Extract GlowingKatanas-v2.0.0.zip to a normal folder and double-click install.bat.
+4. Extract GlowingKatanas-v2.1.0.zip to a normal folder and double-click install.bat.
    - It finds your game and mods folders (or asks you) and installs in under a minute.
    - If anything goes wrong it undoes everything and tells you what to do.
 5. Start the game, press F5 and give yourself a katana.
@@ -64,7 +70,7 @@ The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (http
 
 YouTube: https://www.youtube.com/@officialkingyy
 
-SHA-256: 62e67569417e860f9cb9624569faab1c980e2acadd1c5cf08d07ee83ccb30dfc
+SHA-256: 18d7ec2372ab3a50a7bd81fbedbbec163143a0f99172e1bb6eec3a0c061cf0ff
 
 ## Screenshots
 
